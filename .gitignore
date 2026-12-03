@@ -53,3 +53,8 @@ dkms.conf
 
 # debug information files
 *.dwo
+/sphinx
+/sphinx1
+/sphinx2
+/sphinx3
+/sphinx4
